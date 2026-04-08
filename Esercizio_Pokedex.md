@@ -6,8 +6,8 @@
 
 [Responsabilità](Responsabilità)
 
-[Struttura](Struttura)
-
 [Struttura Progetto](StrutturaProgetto)
+
+[Funzionalità](Funzionalità)
 
 [Future Implementazioni](FutureImplementazioni)
