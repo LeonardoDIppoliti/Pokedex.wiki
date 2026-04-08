@@ -1,0 +1,1 @@
+In futuro prevediamo di introdurre sprite in pixel art dei vari Pokémon e l'aggiunta di nuovi Pokémon
