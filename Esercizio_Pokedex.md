@@ -10,4 +10,4 @@
 
 [Funzionalità](Funzionalità)
 
-[Future Implementazioni](FutureImplementazioni)
+[Sviluppi Futuri](FutureImplementazioni)
