@@ -1,0 +1,1 @@
+il progetto è diviso in n package dove ci sono n-classi che fanno queste cose
